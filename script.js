@@ -1,12 +1,4 @@
-/* =====================================================================
-   EDIT HERE
-   1. LINKS: fill in your URLs. A link stays hidden until it has a value.
-      "cv" and "letter" can be a file next to this page, e.g. "cv-imane-laazibi.pdf".
-   2. PROJECTS: add "repo" (GitHub/GitLab URL) and "shots" (screenshots) below.
-      shots example: [{ src: "images/pollution-1.png", alt: "Report form" }]
-   3. CERTIFICATIONS: add an entry to "certs" in each language (the carousel adapts).
-   ===================================================================== */
-var LINKS = { github: "https://github.com/seisaww", gitlab: "https://gitlab.com/laazibiimane101", linkedin: "https://www.linkedin.com/in/imane-l-827170275/", cv: "candidature/CV-Imane_LAAZIBI.pdf", letter: "candidature/CL-Imane_LAAZIBI.pdf" };   /* paste your GitLab and LinkedIn URLs here */
+var LINKS = { github: "https://github.com/seisaww", gitlab: "https://gitlab.com/laazibiimane101", linkedin: "https://www.linkedin.com/in/imane-l-827170275/", cv: "candidature/CV-Imane_LAAZIBI.pdf", letter: "candidature/CL-Imane_LAAZIBI.pdf" };
 var EMAIL = "laazibiimane101@gmail.com";
 
 var PROJECT_META = [
@@ -41,7 +33,7 @@ var PROJECT_META = [
       { src: "images/pacmanc/pacmanc1.png", alt: { fr: "Écran d'accueil", en: "Start screen" } },
       { src: "images/pacmanc/pacmanc2.png", alt: { fr: "Partie en cours", en: "Game in progress" } }
     ] },
-  
+
   { key: "androidgames", art: "pad", tech: ["Kotlin", "Jetpack Compose", "Room", "Android Studio"],
     repo: "https://github.com/seisaww/AppMobile_LAAZIBI-Imane", cover: "",
     shots: [
@@ -51,13 +43,6 @@ var PROJECT_META = [
     ] }
 ];
 
-/* =====================================================================
-   SKILLS
-   lv: "work" (used at work) | "proj" (used in projects) | "basics" (notions)
-   at: where it was used. A project key (see PROJECT_META) shows that project name;
-       any other key comes from PLACES below.
-   Within a group, skills are shown strongest first (work, then proj, then basics).
-   ===================================================================== */
 var PLACES = {
   domial: { fr: "Alternance chez Domial", en: "Work-study at Domial" },
   luence: { fr: "Stage chez Luence", en: "Internship at Luence" },
@@ -70,10 +55,12 @@ var PLACES = {
 };
 
 var SKILLS = [
-  { g: { fr: "Data & BI", en: "Data & BI" }, items: [
+  { g: { fr: "Intégration de données & BI", en: "Data integration & BI" }, items: [
+    { n: "Talend (ETL)", lv: "work", at: ["domial"] },
+    { n: { fr: "Flux d'intégration de données", en: "Data integration flows" }, lv: "work", at: ["domial"] },
+    { n: { fr: "Qualité des données", en: "Data quality" }, lv: "work", at: ["domial"] },
     { n: "SQL", lv: "work", at: ["domial", "pollution", "alcateams", "bts", "cnam"] },
     { n: "SQL Server", lv: "work", at: ["domial", "bts"] },
-    { n: "Talend (ETL)", lv: "work", at: ["domial"] },
     { n: "Power BI", lv: "work", at: ["domial"] },
     { n: "Qlik", lv: "work", at: ["domial"] },
     { n: "PostgreSQL", lv: "proj", at: ["pollution", "alcateams", "cnam"] },
@@ -120,24 +107,21 @@ var SKILLS = [
   ] }
 ];
 
-/* =====================================================================
-   CONTENT (English + French). To add a language, copy one block.
-   ===================================================================== */
 var C = {
   en: {
     title: "Imane Laazibi | Computer science engineering student",
-    desc: "Portfolio of Imane Laazibi, a computer science engineering student (CNAM Grand Est) and work-study Data & BI Engineer at Domial.",
+    desc: "Portfolio of Imane Laazibi, computer science engineering student (CNAM Grand Est) and Data & BI Engineer at Domial, where she builds Talend data flows.",
     ui: {
       skip: "Skip to content",
       nav_home: "Home", nav_about: "About", nav_skills: "Skills", nav_projects: "Projects", nav_certs: "Certifications", nav_contact: "Contact",
       theme_aria: "Switch between dark and light theme", lang_btn: "FR", lang_aria: "Passer le site en français",
       hero_role: "Computer science engineering student.",
-      hero_intro: "As a work-study Data & BI Engineer at Domial, I design BI reports for the company's business teams, set up data quality controls and build the data architecture of our data warehouse (DWH). Alongside this, I am studying for my engineering degree at CNAM Grand Est.",
-      hero_status: "Looking for an internship abroad (9 weeks minimum, in English or French) in data, software development or IT support, from July to October 2027.",
+      hero_intro: "I am a Data & BI Engineer at Domial on a work-study contract. I design and build data flows with Talend (ETL) from start to finish: I extract the data, transform it, check its quality and load it. I also create BI reports for the business teams. At the same time, I am studying for my engineering degree at CNAM Grand Est.",
+      hero_status: "I am looking for an internship abroad in data, software development or IT support, for at least 9 weeks between July and October 2027 (in English or French).",
       cta_projects: "See my projects", cta_contact: "Get in touch",
       about_title: "How I got into computer science",
-      about_p1: "I earned an STMG baccalaureate (management and business track, marketing option) with honours. I enjoyed the Python we did in maths class, so I went on to a BTS SIO (SLAM option), a two-year degree in software development, with no prior background in computing.",
-      about_p2: "This degree opened the door to the engineering programme at CNAM Grand Est, which I am following as a work-study student. At Domial, I build BI reports for the company's business teams, set up data quality controls and handle data governance.",
+      about_p1: "I passed a business baccalaureate (STMG, marketing option) with honours. In maths class we did some Python and I really liked it. So I chose a two-year degree in software development (BTS SIO, SLAM option), even though I had never studied computing before.",
+      about_p2: "After this degree, I joined the engineering programme at CNAM Grand Est as a work-study student. At Domial, I build the company's data flows with Talend, from extracting the data to making it available to the business teams, with quality checks at each step.",
       facts_title: "Currently",
       facts: [
         ["Studying", "Engineering degree in Computer Science, Information Systems track (2025–2028)"],
@@ -148,7 +132,7 @@ var C = {
       tl_title: "Experience and education",
       skills_title: "Tools and skills",
       lv_work: "At work", lv_proj: "In projects", lv_basics: "Basics",
-      sk_hint: "Hover over or select a skill to see where I used it.",
+      sk_hint: "Hover over or click a skill to see where I used it.",
       sk_from: "Learned through", sk_close: "Close",
       projects_title: "Projects",
       prev_aria: "Previous project", next_aria: "Next project", c_prev_aria: "Previous certification", c_next_aria: "Next certification", open_hint: "See details",
@@ -160,84 +144,85 @@ var C = {
       f_ok: "Message sent. I'll get back to you as soon as I can.",
       f_fallback: "The message couldn't be sent directly, so your email app will open instead.",
       l_github: "GitHub", l_gitlab: "GitLab", l_linkedin: "LinkedIn", l_cv: "CV", l_letter: "Cover letter",
-      circuit_hint: "Drag the devices around, or select one to see its details."
+      circuit_hint: "Drag the devices around, or click one to see the details."
     },
     timeline: [
       { date: "Aug 2025 – present", title: "Data & BI Engineer (work-study)", where: "Domial, Colmar", bullets: [
-        "Designing BI reports for the company's business teams.",
-        "Setting up data quality controls.",
-        "Building the data architecture of our data warehouse (DWH).",
-        "Took part in a year-long migration of data integration workflows from Qlik to Talend (ETL), with metadata-driven jobs."
+        "Designing and building Talend (ETL) data flows from start to finish, with data from the company's ERP.",
+        "Creating metadata-driven Talend jobs to automate the flows and make them consistent.",
+        "Adding data quality checks inside the flows.",
+        "Took part in the year-long migration of the flows from Qlik to Talend.",
+        "Creating BI reports for the business teams."
       ] },
       { date: "2025 – 2028 (expected)", title: "Engineering degree in Computer Science, Information Systems track", where: "CNAM Grand Est, Strasbourg" },
       { date: "Jan – Feb 2025", title: "Web developer intern", where: "Luence, Strasbourg", text: "Redesigned the company website using WordPress and Elementor." },
       { date: "2023 – 2025", title: "BTS SIO, SLAM option (two-year higher national diploma in software development)", where: "Lycée René Cassin, Strasbourg" },
-      { date: "Before 2023", title: "STMG baccalaureate, marketing option", where: "Management and business technology track", text: "Passed with honours (mention assez bien)." }
+      { date: "Before 2023", title: "STMG baccalaureate, marketing option", where: "Management and business technology track", text: "Passed with honours." }
     ],
     projects: {
       alcateams: {
         name: "ALCATeams", kind: "Team project for Alcatel, 8 people",
         desc: "An enterprise social network that extends Alcatel's Rainbow collaboration platform.",
-        context: "Project carried out for Alcatel. The goal was to extend Rainbow with an enterprise social network in which employees are grouped into communities where they can exchange and search messages.",
-        role: "As one of eight team members, I mainly worked on the communities: member roles and sub-groups.",
-        features: ["Communities with member roles and sub-groups", "Messages synchronised with Rainbow", "Full-text message search with Meilisearch", "Back end with a PostgreSQL database managed with Prisma and running in Docker"]
+        context: "A project for Alcatel. The goal was to add a company social network to Rainbow. Employees join communities, where they can send messages and search through them.",
+        role: "We were a team of eight. I mostly worked on the communities: member roles and sub-groups.",
+        features: ["Communities with member roles and sub-groups", "Messages synchronised with Rainbow", "Full-text message search with Meilisearch", "Back end with a PostgreSQL database, Prisma and Docker"]
       },
       pollution: {
         name: "Air pollution reporting app", kind: "Individual project",
         desc: "A full-stack web app for reporting air pollution incidents, with user accounts and favourites.",
-        context: "Academic project. The goal was to build a complete application, from the user interface to the database, where users can report pollution incidents that are then stored in a structured way.",
-        role: "Individual project: I designed and built the whole application, from the Angular interface to the Node.js API and the PostgreSQL database.",
+        context: "A school project. The goal was to build a complete application, from the interface to the database, where users can report pollution problems.",
+        role: "I worked alone and built the whole application: the Angular interface, the Node.js API and the PostgreSQL database.",
         features: [
-          "Report pollution incidents and browse them in a list with a detail page",
-          "Sign-up and login with JWT authentication and passwords hashed with bcrypt",
-          "Protected pages (Angular route guard) and an HTTP interceptor that adds the token to every request",
-          "Favourite reports managed with NGXS and kept across sessions",
-          "REST API built with Node.js and Express, using Sequelize with PostgreSQL"
+          "Report pollution problems and see them in a list, with a page for each one",
+          "Sign-up and login with JWT, and passwords protected with bcrypt",
+          "Private pages (Angular route guard) and an HTTP interceptor that adds the token to each request",
+          "Favourite reports saved with NGXS, even after logging out",
+          "REST API with Node.js, Express, Sequelize and PostgreSQL"
         ]
       },
       boards: {
         name: "Board game platform", kind: "Team project, 4 people",
-        desc: "A C++ and Qt platform with four board games, where you can play against a friend, against an AI, or watch two AIs play each other.",
-        context: "Academic team project in C++. The goal was to bring several board games together in a single platform, designed with object-oriented principles and SOLID so that a new game could be added without changing the rest of the code.",
-        role: "As one of four team members, I developed the checkers game and the save system (saving, serialising and loading games), and contributed to refactoring and code quality.",
+        desc: "A C++ and Qt platform with four board games. You can play against a friend or an AI, or watch two AIs play.",
+        context: "A school team project in C++. The goal was to put several board games in one platform. We used object-oriented design and SOLID, so a new game can be added without changing the rest of the code.",
+        role: "We were a team of four. I built the checkers game and the save system (saving and loading games), and I helped clean up and improve the code.",
         features: [
           "Four games: tic-tac-toe, Connect 4, Othello and checkers",
           "Three modes: player vs player, player vs AI and AI vs AI",
-          "AI opponents based on interchangeable strategies (Strategy pattern)",
-          "Save a game at any time and resume it later from the menu",
-          "A Qt graphical interface and a console version sharing the same game engine"
+          "AI players that use different strategies (Strategy pattern)",
+          "Save a game at any time and continue it later from the menu",
+          "A Qt interface and a console version that use the same game engine"
         ]
       },
       pacmanc: {
         name: "Pac-Man in C", kind: "Pair project in C",
-        desc: "A Pac-Man game written in C with SDL2, following the rules of the original arcade version.",
-        context: "The goal was to rebuild Pac-Man in C following the rules of the original 1980 arcade game, based on a written development plan covering the maze, scoring and ghost behaviour.",
-        role: "Pair project. I focused on the game logic and code (map, entities, ghost AI, scoring) rather than on the sprites.",
-        features: ["Maze with warp tunnels, pellets and power pellets", "Ghost AI alternating between scatter and chase modes", "Lives, scoring and bonus fruits that change with each level", "Graphics and sound with SDL2"]
+        desc: "A Pac-Man game in C with SDL2, with the same rules as the original arcade game.",
+        context: "The goal was to recreate the 1980 arcade Pac-Man in C. We followed a written plan for the maze, the score and the ghosts.",
+        role: "We were two. I worked on the game logic and the code (map, characters, ghost AI, score), not on the graphics.",
+        features: ["Maze with warp tunnels, pellets and power pellets", "Ghosts that switch between scatter and chase modes", "Lives, score and bonus fruits that change at each level", "Graphics and sound with SDL2"]
       },
       pacman: {
         name: "Pac-Man in Unity", kind: "Team project, 4 people",
-        desc: "A Pac-Man game built in Unity, with an AI trained over several months to play in the player's place, and adjustable difficulty.",
-        context: "Year-long academic team project. The goal was to recreate Pac-Man with Unity and C#, then take it further with a settings menu, a map editor and an AI that learns to play on its own through reinforcement learning.",
-        role: "As one of four team members, I first built the Pac-Man character and its movement, then mainly developed the ghosts: their distinct chase behaviours (ambusher, flanker), the scatter, frightened and return-home modes, and the refactoring of their code.",
+        desc: "A Pac-Man game in Unity, with an AI that learned to play by itself over several months, and a difficulty you can change.",
+        context: "A school team project that lasted a whole year. The goal was to recreate Pac-Man with Unity and C#, then add a settings menu, a map editor and an AI that learns to play by itself (reinforcement learning).",
+        role: "We were a team of four. First I built Pac-Man and his movements. Then I mostly worked on the ghosts: their different ways of chasing Pac-Man, their scatter, frightened and return-home modes, and cleaning up their code.",
         features: [
-          "An AI built with Unity ML-Agents (PPO) and trained over several months, which plays Pac-Man in the player's place",
-          "Settings screen: Pac-Man and ghost speed, power pellet duration, ghost release time and active ghosts, with an estimated difficulty level (easy, normal, hard) and an AI autopilot toggle",
-          "Four ghosts, each with its own movement behaviour, based on nodes placed at maze intersections",
-          "A map editor to save and load mazes, with two playable maps",
-          "Score, rounds, lives and a Game Over screen to play again"
+          "An AI made with Unity ML-Agents (PPO), trained for several months, that can play instead of the player",
+          "Settings screen: speed of Pac-Man and the ghosts, power pellet time, ghost release time and active ghosts, with a difficulty level (easy, normal, hard) and an AI autopilot option",
+          "Four ghosts that each move in their own way, using points placed at the maze crossings",
+          "A map editor to save and load mazes, with two maps to play",
+          "Score, rounds, lives and a Game Over screen to start again"
         ]
       },
       androidgames: {
         name: "Android mini-games", kind: "Individual project, mobile app",
         desc: "An Android app in Kotlin and Jetpack Compose with two mini-games and a shared leaderboard.",
-        context: "Academic project to learn mobile development. The goal was to build an app with a game menu, two games developed during lab sessions and a leaderboard stored on the phone.",
-        role: "Individual project: I designed and developed the whole application.",
+        context: "A school project to learn mobile development. The goal was to build an app with a game menu, two games made in class and a leaderboard saved on the phone.",
+        role: "I worked alone and built the whole application.",
         features: [
-          "A menu listing the games with a short description, and a nickname required to play",
-          "Timing game: stop the timer as close as possible to a target time, with a speed that changes with the score",
-          "Word game: find the hidden word in a letter grid, with a hint and the best score saved",
-          "Top 10 leaderboard stored locally with Room, with a reset button"
+          "A menu with the games and a short description, and a nickname to enter before playing",
+          "Timing game: stop the timer as close as possible to a target time; the speed changes with the score",
+          "Word game: find the hidden word in a grid of letters, with a hint and the best score saved",
+          "Top 10 leaderboard saved on the phone with Room, with a reset button"
         ]
       }
     },
@@ -253,18 +238,18 @@ var C = {
 
   fr: {
     title: "Imane Laazibi | Étudiante ingénieure en informatique",
-    desc: "Portfolio d'Imane Laazibi, étudiante ingénieure en informatique (CNAM Grand Est) et ingénieure Data & BI en alternance chez Domial.",
+    desc: "Portfolio d'Imane Laazibi, étudiante ingénieure en informatique (CNAM Grand Est) et ingénieure Data & BI en alternance chez Domial, où elle construit les flux de données sous Talend.",
     ui: {
       skip: "Aller au contenu",
       nav_home: "Accueil", nav_about: "À propos", nav_skills: "Compétences", nav_projects: "Projets", nav_certs: "Certifications", nav_contact: "Contact",
       theme_aria: "Basculer entre le thème sombre et le thème clair", lang_btn: "EN", lang_aria: "Switch the site to English",
       hero_role: "Étudiante ingénieure en informatique.",
-      hero_intro: "Ingénieure Data & BI en alternance chez Domial, je conçois des rapports BI pour les différents métiers de l'entreprise, je mets en place des contrôles de qualité des données et je construis l'architecture de notre entrepôt de données (DWH). En parallèle, je prépare mon diplôme d'ingénieure au CNAM Grand Est.",
+      hero_intro: "Ingénieure Data & BI en alternance chez Domial, je conçois et construis de bout en bout les flux d'intégration de données sous Talend (ETL) : extraction, transformation, contrôles qualité et chargement. Je réalise aussi des rapports BI pour les différents métiers de l'entreprise. En parallèle, je prépare mon diplôme d'ingénieure au CNAM Grand Est.",
       hero_status: "Je recherche un stage à l'étranger de 9 semaines minimum, en anglais ou en français, en data, en développement logiciel ou en support informatique, de juillet à octobre 2027.",
       cta_projects: "Voir mes projets", cta_contact: "Me contacter",
       about_title: "Comment j'ai découvert l'informatique",
       about_p1: "J'ai obtenu un bac STMG option marketing avec mention assez bien. J'ai pris goût au Python que nous faisions en cours de mathématiques, et je me suis donc orientée vers un BTS SIO option SLAM (développement logiciel), sans aucune base en informatique.",
-      about_p2: "Ce diplôme m'a ouvert les portes du cycle ingénieur du CNAM Grand Est en alternance. Chez Domial, je développe des rapports BI pour les différents métiers de l'entreprise, je mets en place des contrôles de qualité des données et j'assure leur gouvernance.",
+      about_p2: "Ce diplôme m'a ouvert les portes du cycle ingénieur du CNAM Grand Est en alternance. Chez Domial, je construis les flux de données sous Talend, de l'extraction à la mise à disposition des données pour les métiers, avec des contrôles de qualité à chaque étape.",
       facts_title: "Actuellement",
       facts: [
         ["En formation", "Cycle ingénieur en informatique, option Systèmes d'information (2025 à 2028)"],
@@ -291,10 +276,11 @@ var C = {
     },
     timeline: [
       { date: "Depuis août 2025", title: "Ingénieure Data & BI en alternance", where: "Domial, Colmar", bullets: [
-        "Conception de rapports BI pour les différents métiers de l'entreprise.",
-        "Mise en place de contrôles de qualité des données.",
-        "Contribution à la conception de l'architecture de notre entrepôt de données (DWH).",
-        "Participation à une migration d'un an des flux d'intégration de données de Qlik vers Talend (ETL), avec des jobs pilotés par les métadonnées."
+        "Conception et construction de bout en bout des flux d'intégration de données sous Talend (ETL), à partir de l'ERP de l'entreprise.",
+        "Développement de jobs Talend pilotés par les métadonnées pour automatiser et standardiser les flux.",
+        "Contrôles de qualité des données intégrés dans les flux.",
+        "Participation à la migration d'un an des flux de Qlik vers Talend.",
+        "Rapports BI pour les différents métiers de l'entreprise."
       ] },
       { date: "2025 à 2028 (prévu)", title: "Cycle ingénieur en informatique, option Systèmes d'information", where: "CNAM Grand Est, Strasbourg" },
       { date: "Janv. – févr. 2025", title: "Stagiaire développeuse web", where: "Luence, Strasbourg", text: "Refonte du site web de l'entreprise avec WordPress et Elementor." },
@@ -379,7 +365,6 @@ var C = {
   }
 };
 
-/* Abstract geometric covers (used until you add a real screenshot as "cover") */
 var ART = {
   rings: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="s" cx="250" cy="112" r="28"/><circle class="s" cx="250" cy="112" r="58"/><circle class="s" cx="250" cy="112" r="88"/><circle class="s" cx="250" cy="112" r="118"/><circle class="f" cx="250" cy="112" r="6"/><circle class="f" cx="170" cy="70" r="4"/><circle class="fd" cx="320" cy="150" r="9"/><circle class="f" cx="300" cy="60" r="3"/><circle class="f" cx="205" cy="165" r="3.5"/></svg>',
   maze: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="s" d="M60 40 H340 V185 H60 Z"/><path class="s" d="M100 80 H200 V130 H100 Z"/><path class="s" d="M240 80 H300 V145 H240 Z"/><path class="s" d="M130 160 H210"/><circle class="f" cx="86" cy="60" r="4"/><circle class="f" cx="126" cy="60" r="4"/><circle class="f" cx="166" cy="60" r="4"/><circle class="f" cx="206" cy="60" r="4"/><circle class="f" cx="246" cy="60" r="4"/><circle class="f" cx="286" cy="60" r="4"/><circle class="f" cx="320" cy="112" r="4"/><circle class="f" cx="220" cy="105" r="4"/><circle class="fd" cx="80" cy="165" r="10"/></svg>',
@@ -389,9 +374,6 @@ var ART = {
   pad: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="s" x="120" y="45" width="160" height="135" rx="18"/><path class="s" d="M150 140 H190 M170 120 V160"/><circle class="f" cx="236" cy="128" r="9"/><circle class="fd" cx="258" cy="150" r="9"/><rect class="s" x="140" y="62" width="120" height="40" rx="4"/><circle class="f" cx="200" cy="82" r="5"/></svg>'
 };
 
-/* =====================================================================
-   APP
-   ===================================================================== */
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -404,14 +386,12 @@ var ART = {
   var lastFocus = null;
   var openIndex = -1;
 
-  /* ---------- language ---------- */
   try { lang = localStorage.getItem("lang"); } catch (e) {}
   if (lang !== "fr" && lang !== "en") {
     lang = ((navigator.language || "en").toLowerCase().indexOf("fr") === 0) ? "fr" : "en";
   }
   function ui() { return C[lang].ui; }
 
-  /* ---------- reveal observer ---------- */
   io = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
       if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
@@ -427,7 +407,6 @@ var ART = {
   }
   $$("[data-reveal-mask]").forEach(function (h) { h.classList.add("mask"); });
 
-  /* ---------- rendering ---------- */
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
   function renderStatic() {
@@ -458,7 +437,6 @@ var ART = {
     onScroll();
   }
 
-  /* a value can be a plain string or { fr: "...", en: "..." } */
   function tr(v) { return typeof v === "string" ? v : (v[lang] || v.fr || v.en || ""); }
   var LV_ORDER = { work: 0, proj: 1, basics: 2 };
   function lvLabel(lv) { return ui()["lv_" + lv]; }
@@ -482,7 +460,6 @@ var ART = {
     }).join("");
   }
 
-  /* ---------- skill popover: where each skill was used ---------- */
   var pop = document.createElement("div");
   pop.id = "skillPop"; pop.className = "skill-pop"; pop.hidden = true;
   var popChip = null, popPinned = false, popTimer = 0;
@@ -501,7 +478,7 @@ var ART = {
   }
 
   function placeSkillPop(chip) {
-    chip.insertAdjacentElement("afterend", pop);   /* right after the chip, so Tab reaches its close button */
+    chip.insertAdjacentElement("afterend", pop);
     pop.hidden = false;
     var max = chip.parentNode.clientWidth - pop.offsetWidth;
     pop.style.left = Math.max(0, Math.min(chip.offsetLeft, max)) + "px";
@@ -538,7 +515,7 @@ var ART = {
     if (t.closest(".pop-x")) { closeSkillPop(true); return; }
     var chip = t.closest(".chip");
     if (!chip) return;
-    openSkillPop(chip, true);   /* a click always shows it; close with ×, Esc or a click elsewhere */
+    openSkillPop(chip, true);
   });
   if (finePointer) {
     skillList.addEventListener("mouseover", function (e) {
@@ -560,9 +537,8 @@ var ART = {
   });
   window.addEventListener("resize", function () { if (popChip) placeSkillPop(popChip); });
 
-  /* screenshot captions can be a plain string or { fr: "...", en: "..." } */
   function altOf(s) { var a = s.alt || ""; return typeof a === "string" ? a : (a[lang] || a.fr || a.en || ""); }
-  /* an image inside a frame: blurred copy behind, whole image on top (any ratio) */
+
   function framed(src, alt, art) {
     return ' style="--img:url(&quot;' + esc(src) + '&quot;)" data-art="' + art + '"><img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" decoding="async">';
   }
@@ -615,7 +591,6 @@ var ART = {
       "</div>";
   }
 
-  /* if an image can't load, show the project's illustration instead of a broken icon */
   document.addEventListener("error", function (e) {
     var img = e.target;
     if (!img || img.tagName !== "IMG") return;
@@ -627,7 +602,6 @@ var ART = {
     box.innerHTML = ART[box.getAttribute("data-art")] || "";
   }, true);
 
-  /* ---------- full-size screenshot viewer ---------- */
   var lb = $("#lb"), lbIndex = 0;
   function renderLightbox() {
     if (openIndex < 0) return;
@@ -677,7 +651,6 @@ var ART = {
     firstRender = false;
   }
 
-  /* ---------- theme + language buttons ---------- */
   $("#themeBtn").addEventListener("click", function () {
     var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
     root.setAttribute("data-theme", next);
@@ -690,7 +663,6 @@ var ART = {
     renderAll();
   });
 
-  /* ---------- rail: active section + glowing pipeline ---------- */
   var links = $$("#railList a");
   var fill = $("#railFill");
   var mq = window.matchMedia("(max-width: 860px)");
@@ -721,7 +693,6 @@ var ART = {
   window.addEventListener("resize", setFill);
   setActive("home");
 
-  /* ---------- scroll-linked timeline ---------- */
   var ticking = false;
   function onScroll() {
     var tl = $("#tl");
@@ -737,7 +708,6 @@ var ART = {
     if (!ticking) { ticking = true; requestAnimationFrame(function () { onScroll(); ticking = false; }); }
   }, { passive: true });
 
-  /* ---------- carousels (projects + certifications) ---------- */
   var behavior = function () { return reduce ? "auto" : "smooth"; };
   function carousel(track, prev, next, count, sel) {
     function stepSize() {
@@ -762,7 +732,6 @@ var ART = {
   var track = $("#track");
   var updateProjects = carousel(track, $("#prev"), $("#next"), $("#count"), ".card");
 
-  /* tilt on hover (mouse only) */
   if (finePointer && !reduce) {
     track.addEventListener("pointermove", function (e) {
       var card = e.target.closest ? e.target.closest(".card") : null;
@@ -782,7 +751,6 @@ var ART = {
     });
   }
 
-  /* ---------- project dialog ---------- */
   var dlg = $("#dlg");
   track.addEventListener("click", function (e) {
     var card = e.target.closest ? e.target.closest(".card") : null;
@@ -805,7 +773,6 @@ var ART = {
     if (lastFocus) lastFocus.focus();
   });
 
-  /* ---------- contact form ---------- */
   var form = $("#form"), statusEl = $("#formStatus"), sendBtn = $("#send");
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -830,12 +797,8 @@ var ART = {
       .then(function () { sendBtn.disabled = false; });
   });
 
-  /* =====================================================================
-     HERO: typed SQL query, decoding name, live data network
-     ===================================================================== */
   var hero = $("#home");
 
-  /* name: letters decode from random glyphs, then settle */
   var GLYPHS = "01{}<>/#$%&=+*ABCDEF";
   function buildWord(el, text, startAt) {
     el.innerHTML = "";
@@ -870,7 +833,6 @@ var ART = {
   buildWord($("#w1"), "Imane", 350);
   buildWord($("#w2"), "Laazibi", 700);
 
-  /* typed query line */
   (function () {
     var el = $("#typed"), q = "SELECT * FROM portfolio WHERE owner = 'Imane Laazibi';", i = 0;
     if (!el) return;
@@ -881,7 +843,6 @@ var ART = {
     }, 250);
   })();
 
-  /* ---------- pointer: spotlight, name parallax, magnetic buttons ---------- */
   var nameEl = $("#name");
   if (finePointer && !reduce) {
     var lastBtn = null;
@@ -901,7 +862,6 @@ var ART = {
     }, { passive: true });
   }
 
-  /* ---------- page-wide data network (one background for every section) ---------- */
   (function () {
     var cv = $("#bgCanvas");
     if (!cv || !cv.getContext) return;
@@ -953,7 +913,7 @@ var ART = {
         ctx.shadowColor = accent; ctx.shadowBlur = a.big ? 14 : 0;
         ctx.beginPath(); ctx.arc(a.x, a.y, a.big ? a.r + 1.6 : a.r, 0, 6.2832); ctx.fill();
       }
-      /* data packets travelling along links */
+
       ctx.shadowBlur = 12; ctx.globalAlpha = 1;
       for (i = pulses.length - 1; i >= 0; i--) {
         var p = pulses[i], A = nodes[p.a], B = nodes[p.b];
@@ -1003,7 +963,6 @@ var ART = {
     resize(); start();
   })();
 
-  /* ---------- certifications: a draggable, glowing network topology ---------- */
   var circ = { pos: [], sel: 0, edges: [], packets: [], raf: 0, vis: false, last: 0 };
   var CERT_POS = [[.5, .13], [.18, .3], [.82, .3], [.16, .78], [.84, .78], [.5, .9]];
   var EDGE_SET = [[1, 2], [1, 3], [2, 4], [3, 5], [4, 6], [5, 6]];
@@ -1069,7 +1028,7 @@ var ART = {
     circ.raf = requestAnimationFrame(circTick);
   }
   function circStart() { if (!circ.raf && circ.vis && !reduce) { circ.last = performance.now(); circ.raf = requestAnimationFrame(circTick); } }
-  /* the details bubble opens right next to the selected device (0 = none open) */
+
   var popEl = $("#certPop");
   function selectCert(i) {
     var c = C[lang].certs[i - 1];
@@ -1086,7 +1045,7 @@ var ART = {
     popEl.removeAttribute("aria-hidden");
     popEl.classList.remove("open");
     placePop();
-    void popEl.offsetWidth;                     /* restart the opening animation */
+    void popEl.offsetWidth;
     popEl.classList.add("open");
   }
   function placePop() {
@@ -1094,12 +1053,12 @@ var ART = {
     var w = circuitEl.clientWidth, h = circuitEl.clientHeight, m = 12;
     var p = circ.pos[circ.sel], x = p.fx * w, y = p.fy * h;
     var pw = popEl.offsetWidth, ph = popEl.offsetHeight, left, top, origin;
-    if (w >= pw * 2 + 140) {                     /* wide: beside the device, on the side with more room */
+    if (w >= pw * 2 + 140) {
       var right = p.fx < .5;
       left = right ? x + 56 : x - 56 - pw;
       top = y - ph / 2;
       origin = right ? "left center" : "right center";
-    } else {                                     /* narrow: below or above the device */
+    } else {
       var below = p.fy < .5;
       left = x - pw / 2;
       top = below ? y + 64 : y - 64 - ph;
@@ -1131,17 +1090,17 @@ var ART = {
     function end() {
       if (!drag) return;
       drag.n.classList.remove("drag");
-      if (!drag.moved && drag.i > 0) selectCert(circ.sel === drag.i ? 0 : drag.i);   /* click again to close */
+      if (!drag.moved && drag.i > 0) selectCert(circ.sel === drag.i ? 0 : drag.i);
       drag = null;
     }
     nodesEl.addEventListener("pointerup", end);
     nodesEl.addEventListener("pointercancel", end);
     nodesEl.addEventListener("click", function (e) {
-      if (e.detail !== 0) return;               /* keyboard activation only */
+      if (e.detail !== 0) return;
       var n = e.target.closest ? e.target.closest(".cert") : null;
       if (n) { var k = +n.getAttribute("data-n"); selectCert(circ.sel === k ? 0 : k); }
     });
-    /* close: the × button, a click on the empty board, or Escape */
+
     circuitEl.addEventListener("click", function (e) {
       var t = e.target;
       if (t.closest(".pop-close")) {
