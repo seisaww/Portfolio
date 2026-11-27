@@ -82,6 +82,7 @@ var SKILLS = [
     { n: "React", lv: "proj", at: ["alcateams"] },
     { n: "Angular", lv: "proj", at: ["pollution", "bts", "cnam"] },
     { n: "Node.js / Express", lv: "proj", at: ["alcateams", "pollution", "bts"] },
+    { n: { fr: "API REST", en: "REST APIs" }, lv: "proj", at: ["pollution", "alcateams", "devnet"] },
     { n: "Android (Jetpack Compose)", lv: "proj", at: ["androidgames"] }
   ] },
   { g: { fr: "Applications et jeux", en: "Desktop & games" }, items: [
@@ -91,7 +92,7 @@ var SKILLS = [
     { n: "Windows Forms", lv: "proj", at: ["cnamproj"] }
   ] },
   { g: { fr: "Conception logicielle", en: "Software design" }, items: [
-    { n: { fr: "Gestion de projet", en: "Project management" }, lv: "work", at: ["bts"," cnam"] },
+    { n: { fr: "Gestion de projet", en: "Project management" }, lv: "work", at: ["bts", "cnam"] },
     { n: { fr: "Conception orientée objet", en: "Object-oriented design" }, lv: "proj", at: ["boards", "pacman"] },
     { n: { fr: "Principes SOLID", en: "SOLID principles" }, lv: "proj", at: ["boards"] },
     { n: "Design patterns", lv: "proj", at: ["cnam"] }
@@ -100,9 +101,9 @@ var SKILLS = [
     { n: "Git / GitHub", lv: "proj", at: ["bts", "cnam"] },
     { n: "Windows", lv: "basics", at: [""] },
     { n: "Docker", lv: "proj", at: ["alcateams", "bts", "cnam"] },
-    { n: "Linux", lv: "basics", at: ["bts", "cnam"] },
+    { n: "Linux", lv: "basics", at: ["cnam"] },
     { n: "Packet Tracer", lv: "basics", at: ["bts"] },
-    { n: "Agile (Scrum)", lv: "basics", at: ["bts"," cnam"] },
+    { n: "Agile (Scrum)", lv: "basics", at: ["cnam"] },
     { n: "Active Directory", lv: "basics", at: ["bts"] }
   ] }
 ];
