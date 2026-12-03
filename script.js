@@ -9,16 +9,25 @@ var PROJECT_META = [
       { src: "images/unity/unity2.png", alt: { fr: "Configuration de la partie et pilote automatique (IA)", en: "Game settings and AI autopilot" } },
       { src: "images/unity/unity1.png", alt: { fr: "Éditeur de cartes", en: "Map editor" } }
     ] },
-  { key: "alcateams", art: "network", tech: ["React", "TypeScript", "Node.js", "PostgreSQL", "Prisma", "Docker"],
-    repo: "https://github.com/alcateams/alcateams", cover: "",
-    shots: [
-      { src: "images/alcateams/alcateams1.png", alt: { fr: "Page de connexion", en: "Login page" } }
-    ] },
+  { key: "minishell", art: "terminal", tech: ["C", "Linux", "POSIX", "Make", "gcov", "Doxygen"],
+    repo: "https://github.com/seisaww/MiniShell", cover: "",
+    shots: [] },
   { key: "pollution", art: "rings", tech: ["Angular", "NGXS", "Node.js", "Express", "PostgreSQL", "JWT"],
     repo: "https://github.com/seisaww/projet_laazibi_imane", cover: "",
     shots: [
       { src: "images/pollusite/pollusite1.png", alt: { fr: "Formulaire de signalement", en: "Report form" } },
       { src: "images/pollusite/pollusite2.png", alt: { fr: "Liste des signalements", en: "List of reports" } }
+    ] },
+  { key: "alcateams", art: "network", tech: ["React", "TypeScript", "Node.js", "PostgreSQL", "Prisma", "Docker"],
+    repo: "https://github.com/alcateams/alcateams", cover: "",
+    shots: [
+      { src: "images/alcateams/alcateams1.png", alt: { fr: "Page de connexion", en: "Login page" } }
+    ] },
+  { key: "pacmanc", art: "maze", tech: ["C", "SDL2"],
+    repo: "https://github.com/Pacman-C/Pacman", cover: "",
+    shots: [
+      { src: "images/pacmanc/pacmanc1.png", alt: { fr: "Écran d'accueil", en: "Start screen" } },
+      { src: "images/pacmanc/pacmanc2.png", alt: { fr: "Partie en cours", en: "Game in progress" } }
     ] },
   { key: "boards", art: "board", tech: ["C++", "Qt 6", "CMake"],
     repo: "https://gitlab.com/jfromageat/cpp_2025", cover: "images/boardgame/boardgame3.png",
@@ -27,16 +36,6 @@ var PROJECT_META = [
       { src: "images/boardgame/boardgame2.png", alt: { fr: "Partie de Puissance 4", en: "Connect 4 game" } },
       { src: "images/boardgame/boardgame3.png", alt: { fr: "Partie d'Othello entre deux IA", en: "Othello game, AI vs AI" } }
     ] },
-  { key: "pacmanc", art: "maze", tech: ["C", "SDL2"],
-    repo: "https://github.com/Pacman-C/Pacman", cover: "",
-    shots: [
-      { src: "images/pacmanc/pacmanc1.png", alt: { fr: "Écran d'accueil", en: "Start screen" } },
-      { src: "images/pacmanc/pacmanc2.png", alt: { fr: "Partie en cours", en: "Game in progress" } }
-    ] },
-  { key: "minishell", art: "terminal", tech: ["C", "Linux", "POSIX", "Make", "gcov", "Doxygen"],
-    repo: "https://github.com/seisaww/MiniShell", cover: "",
-    shots: [] },
-
   { key: "androidgames", art: "pad", tech: ["Kotlin", "Jetpack Compose", "Room", "Android Studio"],
     repo: "https://github.com/seisaww/AppMobile_LAAZIBI-Imane", cover: "",
     shots: [
