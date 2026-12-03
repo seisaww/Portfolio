@@ -33,6 +33,9 @@ var PROJECT_META = [
       { src: "images/pacmanc/pacmanc1.png", alt: { fr: "Écran d'accueil", en: "Start screen" } },
       { src: "images/pacmanc/pacmanc2.png", alt: { fr: "Partie en cours", en: "Game in progress" } }
     ] },
+  { key: "minishell", art: "terminal", tech: ["C", "Linux", "POSIX", "Make", "gcov", "Doxygen"],
+    repo: "https://github.com/seisaww/MiniShell", cover: "",
+    shots: [] },
 
   { key: "androidgames", art: "pad", tech: ["Kotlin", "Jetpack Compose", "Room", "Android Studio"],
     repo: "https://github.com/seisaww/AppMobile_LAAZIBI-Imane", cover: "",
@@ -71,7 +74,7 @@ var SKILLS = [
     { n: "C++", lv: "proj", at: ["boards", "bts", "cnam"] },
     { n: "TypeScript", lv: "proj", at: ["alcateams", "pollution"] },
     { n: "Kotlin", lv: "proj", at: ["androidgames"] },
-    { n: "C", lv: "proj", at: ["pacmanc"] },
+    { n: "C", lv: "proj", at: ["pacmanc", "minishell"] },
     { n: "JavaScript", lv: "proj", at: ["pollution", "bts"] },
     { n: "HTML / CSS", lv: "proj", at: ["alcateams", "pollution"] },
     { n: "PHP", lv: "proj", at: ["btsproj"] },
@@ -101,7 +104,7 @@ var SKILLS = [
     { n: "Git / GitHub", lv: "proj", at: ["bts", "cnam"] },
     { n: "Windows", lv: "basics", at: [""] },
     { n: "Docker", lv: "proj", at: ["alcateams", "bts", "cnam"] },
-    { n: "Linux", lv: "basics", at: ["cnam"] },
+    { n: "Linux", lv: "proj", at: ["minishell", "cnam"] },
     { n: "Packet Tracer", lv: "basics", at: ["bts"] },
     { n: "Agile (Scrum)", lv: "basics", at: ["cnam"] },
     { n: "Active Directory", lv: "basics", at: ["bts"] }
@@ -200,6 +203,21 @@ var C = {
         context: "The goal was to recreate the 1980 arcade Pac-Man in C. We followed a written plan for the maze, the score and the ghosts.",
         role: "We were two. I worked on the game logic and the code (map, characters, ghost AI, score), not on the graphics.",
         features: ["Maze with warp tunnels, pellets and power pellets", "Ghosts that switch between scatter and chase modes", "Lives, score and bonus fruits that change at each level", "Graphics and sound with SDL2"]
+      },
+      minishell: {
+        name: "MiniShell (my_sh)", kind: "Pair project in C, Linux",
+        desc: "A small command-line shell written in C for Linux, which runs commands like bash does.",
+        context: "A project for the Advanced operating systems course. The goal was to rebuild a shell in C using Linux system calls: creating processes, running programs, pipes and redirections.",
+        role: "We were two. I set up the project structure (folders, Makefile, Git workflow) and I built the command execution (fork, execvp, waitpid) and the built-in commands.",
+        features: [
+          "Interactive mode with a prompt, and a batch mode with -c",
+          "Runs programs in child processes with fork, execvp and waitpid, and returns their exit code",
+          "Operators ; && || | and & (background jobs)",
+          "Redirections < > >> and here-documents <<",
+          "Built-in commands: cd, pwd, echo, exit, export and alias",
+          "Command history saved in a file",
+          "Automated tests that compare the output with sh, code coverage with gcov, Doxygen documentation and a man page"
+        ]
       },
       pacman: {
         name: "Pac-Man in Unity", kind: "Team project, 4 people",
@@ -329,6 +347,21 @@ var C = {
         role: "Projet en binôme : je me suis concentrée sur la logique du jeu et le code (carte, entités, IA des fantômes, score) plutôt que sur les sprites.",
         features: ["Labyrinthe avec tunnels latéraux, pastilles et super-pastilles", "IA des fantômes alternant entre les modes dispersion et poursuite", "Vies, score et fruits bonus qui changent à chaque niveau", "Affichage et son avec SDL2"]
       },
+      minishell: {
+        name: "MiniShell (my_sh)", kind: "Projet en binôme, en C sous Linux",
+        desc: "Un petit interpréteur de commandes écrit en C pour Linux, qui exécute les commandes comme bash.",
+        context: "Projet du module Système d'exploitation avancé. L'objectif était de recréer un shell en C à partir des appels système Linux : création de processus, exécution de programmes, tubes et redirections.",
+        role: "Projet en binôme : j'ai mis en place l'architecture du projet (dossiers, Makefile, organisation Git par branches) et j'ai développé l'exécution des commandes (fork, execvp, waitpid) et les commandes internes.",
+        features: [
+          "Mode interactif avec invite de commande, et mode batch avec -c",
+          "Exécution des programmes dans des processus fils avec fork, execvp et waitpid, et récupération de leur code de retour",
+          "Opérateurs ; && || | et & (exécution en arrière-plan)",
+          "Redirections < > >> et here-document <<",
+          "Commandes internes : cd, pwd, echo, exit, export et alias",
+          "Historique des commandes enregistré dans un fichier",
+          "Tests automatiques qui comparent les résultats avec sh, couverture de code avec gcov, documentation Doxygen et page de manuel"
+        ]
+      },
       pacman: {
         name: "Pac-Man sous Unity", kind: "Projet d'équipe, 4 personnes",
         desc: "Un Pac-Man développé sous Unity, avec une IA entraînée pendant plusieurs mois pour jouer à la place du joueur et une difficulté réglable.",
@@ -367,6 +400,7 @@ var C = {
 };
 
 var ART = {
+  terminal: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="s" d="M70 35 H330 V190 H70 Z"/><path class="s" d="M70 60 H330"/><circle class="f" cx="88" cy="48" r="4"/><circle class="f" cx="104" cy="48" r="4"/><circle class="f" cx="120" cy="48" r="4"/><path class="s" d="M92 85 L104 95 L92 105"/><path class="s" d="M116 105 H220"/><path class="s" d="M92 125 H260"/><path class="s" d="M92 145 H190"/><path class="s" d="M92 165 L104 175 L92 185" transform="translate(0 -10)"/><rect class="fd" x="116" y="166" width="14" height="4"/></svg>',
   rings: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="s" cx="250" cy="112" r="28"/><circle class="s" cx="250" cy="112" r="58"/><circle class="s" cx="250" cy="112" r="88"/><circle class="s" cx="250" cy="112" r="118"/><circle class="f" cx="250" cy="112" r="6"/><circle class="f" cx="170" cy="70" r="4"/><circle class="fd" cx="320" cy="150" r="9"/><circle class="f" cx="300" cy="60" r="3"/><circle class="f" cx="205" cy="165" r="3.5"/></svg>',
   maze: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="s" d="M60 40 H340 V185 H60 Z"/><path class="s" d="M100 80 H200 V130 H100 Z"/><path class="s" d="M240 80 H300 V145 H240 Z"/><path class="s" d="M130 160 H210"/><circle class="f" cx="86" cy="60" r="4"/><circle class="f" cx="126" cy="60" r="4"/><circle class="f" cx="166" cy="60" r="4"/><circle class="f" cx="206" cy="60" r="4"/><circle class="f" cx="246" cy="60" r="4"/><circle class="f" cx="286" cy="60" r="4"/><circle class="f" cx="320" cy="112" r="4"/><circle class="f" cx="220" cy="105" r="4"/><circle class="fd" cx="80" cy="165" r="10"/></svg>',
   board: '<svg class="art" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="s"><path d="M120 30 V195 M175 30 V195 M230 30 V195 M285 30 V195"/><path d="M85 65 H320 M85 112 H320 M85 160 H320"/></g><circle class="f" cx="147" cy="88" r="13"/><circle class="fd" cx="202" cy="136" r="13"/><circle class="f" cx="257" cy="88" r="13"/><circle class="fd" cx="147" cy="184" r="13"/><circle class="f" cx="202" cy="42" r="13"/></svg>',
