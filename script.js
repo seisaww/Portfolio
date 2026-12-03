@@ -98,13 +98,18 @@ var SKILLS = [
     { n: { fr: "Gestion de projet", en: "Project management" }, lv: "work", at: ["bts", "cnam"] },
     { n: { fr: "Conception orientée objet", en: "Object-oriented design" }, lv: "proj", at: ["boards", "pacman"] },
     { n: { fr: "Principes SOLID", en: "SOLID principles" }, lv: "proj", at: ["boards"] },
-    { n: "Design patterns", lv: "proj", at: ["cnam"] }
+    { n: "Design patterns", lv: "proj", at: ["cnam"] },
+    { n: { fr: "Tests automatisés et couverture (gcov)", en: "Automated testing and coverage (gcov)" }, lv: "proj", at: ["minishell"] },
+    { n: { fr: "Documentation du code (Doxygen)", en: "Code documentation (Doxygen)" }, lv: "proj", at: ["minishell"] }
   ] },
   { g: { fr: "Systèmes et outils", en: "Systems & tools" }, items: [
-    { n: "Git / GitHub", lv: "proj", at: ["bts", "cnam"] },
+    { n: "Git / GitHub", lv: "proj", at: ["minishell", "bts", "cnam"] },
     { n: "Windows", lv: "basics", at: [""] },
     { n: "Docker", lv: "proj", at: ["alcateams", "bts", "cnam"] },
     { n: "Linux", lv: "proj", at: ["minishell", "cnam"] },
+    { n: { fr: "Programmation système (POSIX)", en: "Systems programming (POSIX)" }, lv: "proj", at: ["minishell"] },
+    { n: { fr: "Scripts shell (Bash)", en: "Shell scripting (Bash)" }, lv: "proj", at: ["minishell"] },
+    { n: "Make", lv: "proj", at: ["minishell"] },
     { n: "Packet Tracer", lv: "basics", at: ["bts"] },
     { n: "Agile (Scrum)", lv: "basics", at: ["cnam"] },
     { n: "Active Directory", lv: "basics", at: ["bts"] }
